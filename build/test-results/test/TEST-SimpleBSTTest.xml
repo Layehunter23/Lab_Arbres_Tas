@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SimpleBSTTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-05-04T03:31:46" hostname="b0466e90a1d1" time="0.271">
+  <properties/>
+  <testcase name="testContainsEtSize()" classname="SimpleBSTTest" time="0.213"/>
+  <testcase name="testForcerCasDegenere()" classname="SimpleBSTTest" time="0.005"/>
+  <testcase name="testHauteurEquilibree()" classname="SimpleBSTTest" time="0.003"/>
+  <testcase name="testPutGet()" classname="SimpleBSTTest" time="0.031"/>
+  <testcase name="testRemplacementValeur()" classname="SimpleBSTTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
